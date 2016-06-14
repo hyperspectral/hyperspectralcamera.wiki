@@ -1,5 +1,3 @@
-Welcome to the hyperspectralcamera wiki!
-
 # What is a hyperspectral camera?
 asdf
 # What is this hyperspectral camera for?
