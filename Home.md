@@ -1,6 +1,6 @@
-## What is a hyperspectral camera?
-asdf
-## What is this hyperspectral camera for?
+## What is a Hyperspectral Camera?
+A Hyperspectral Camera is a device capable of collecting information from different wavelengths of the electromagnetic spectrum. 
+## What is this Hyperspectral Camera for?
 asdf
 ## Who is this hyperspectral camera for?
 asdf
