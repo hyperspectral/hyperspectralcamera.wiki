@@ -11,6 +11,4 @@ asdf
 ## What 3D Modeling Software Package is used for the 3D Models and Why?
 FreeCAD (http://www.freecadweb.org/) ...asdf...
 ## Parts
-<Lenses>
-[Lenses](Lenses)
-[[Lenses|Lenses]]
+* [Lenses](Lenses)
