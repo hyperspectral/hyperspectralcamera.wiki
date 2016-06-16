@@ -5,7 +5,7 @@ The goal for the hyperspectral camera is to obtain a spectrum of color of visibl
 ## Who is this Hyperspectral Camera for?
 This Hyperspectral Camera is for companies that cannot afford millions of dollars worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking.  
 ## What problem does this Hyperspectral Camera solve?
-asd
+It can help oil drillers find oil and other natural recorces faster thus saving money. 
 ## What is the project development roadmap?
 asdf
 ## What 3D Modeling Software Package is used for the 3D Models and Why?
