@@ -9,6 +9,6 @@ asd
 ## What is the project development roadmap?
 asdf
 ## What 3D Modeling Software Package is used for the 3D Models and Why?
-FreeCAD (http://www.freecadweb.org/) ...asdf...
+The software that is used in order to develop the 3d Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is acssible to anyone who wishes to downolad. It is a free application and internet is not required to work this software.
 ## Parts
 * [Lenses](Lenses)
