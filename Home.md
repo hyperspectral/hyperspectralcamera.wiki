@@ -7,10 +7,10 @@ This Hyperspectral Camera is for companies that cannot afford millions of dollar
 ## What problem does this Hyperspectral Camera solve?
 It can help oil drillers find oil and other natural resources faster thus saving money. It can also help keep miners safe because with them knowing what is already under ground they they can to what they need to get to in a shorter amount of time thus they don't have to spend hours in a cave searching and mining 
 ## What is the project development roadmap?
-Week one- Introduction to project/ Brain storming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work.
-Week two- Testing/ Modeling hard-where for final project 
-Week three- Continue modeling/ Taking pictures with prototype/ Program a system for us to view the pictures.
-
+Week One- Introduction to project/ Brain storming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work.
+Week Two- Testing/ Modeling hard-where for final project 
+Week Three- Continue modeling/ Taking pictures with prototype/ Program a system for us to view the pictures.
+Week 
 ## What 3D Modeling Software Package is used for the 3D Models and Why?
 The software that is used in order to develop the 3d Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is acssible to anyone who wishes to downolad. It is a free application and internet is not required to work this software.
 ## Parts
