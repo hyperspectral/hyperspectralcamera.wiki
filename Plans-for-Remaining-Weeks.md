@@ -1,25 +1,16 @@
-# **Tasks Expected to Be Completed for Program Time**
+## **Goals For the Course of 5-Weeks**
+- Plan the following week’s goals for the project (ex. Plan Week-2 in Week-1)
+- Document each week’s progress as a “What We Wanted to Do vs What We Did” format, timeline for the week showing what we wanted to accomplish
+- Create questions and sub-questions for the SIEMENS paper using information gathered (most of the “Distance Testing” data for the camera’s components will compose paper and answer questions)
 
-* Documentation of Week-1 Experience (designing and creating parts)
-* Print 3D pieces in reasonable time for testing (expected to be completed by end of Week-1)
-* Assemble 3D pieces as needed and test for distances needed apart for each component (shortest distance that produces best results)
-* Test Hyperspectral Camera along with develop image processor for viewing (with the help of Swartz for coding)
+## **Distance Testing Procedures**
+- Test variables including: distance of pieces, aperture position and size, lens orientation (front, back), diffraction grating orientation (front, back, upside down), distance from subject, camera type
+- Create chart as such:
 
-## **Breakdown of Roles for Testing/Development Period**
-* Xavier Maldonado: Coding for image processor
-* Adriana Maldonado: Updating Wiki with newly learned information and testing results
-* Tatiana Maldonado: Testing for optimal distance needed for camera to work properly
+| LENS A to Aperture | Aperture to LENS B |LENS B to Diffraction Grating |Diffraction Grating to Camera| Image Quality| Camera Type|
+| :-------------: |:-------------:| :-----:|:-----:|:------:|:---------:|
+| 45mm | 45mm | 45mm | 45mm | Poor | iPhone Camera|
+| 50mm | 45mm | 45mm | 45mm | Blurry | iPhone Camera|
+| 55mm | 45mm | 45mm | 45mm | Clearer | iPhone Camera|
 
-### **Once Testing is Complete**
-* Once distances are found, emphasize work efforts to completing image viewer if not done so already
-* Tatiana will aid in coding and Adriana will begin designing final 3D case for camera components
-* When case is complete, Adriana will test camera on objects to test image viewer
-* **Coding and camera will be improved upon as results are made**
 
-#### **Design for Raspberry Pi Hyperspectral Camera**
-**Tasks needed to complete:**
-- Design case
-- Insert and gather components
-- Program Raspi Pi 
-- Assemble camera
-- Test and Improve based off results
