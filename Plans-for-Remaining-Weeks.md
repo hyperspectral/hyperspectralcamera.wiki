@@ -11,7 +11,7 @@
 * [Week Two](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Two-Goals-vs-Progress)
 * [Week Three](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Three-Goals-vs-Progress)
 * [Week Four](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Four-Goals-vs-Progress)
-* Week Five
+* [Week Five](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Five-Goals-vs-Progress)
 
 
 
