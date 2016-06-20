@@ -6,10 +6,8 @@ A Hyperspectral Camera is a device capable of collecting information from differ
 
 <p align="center">  <img src="http://cdn.phys.org/newman/gfx/news/hires/2011/2-conservingbi.jpg">
 
-This Hyperspectral Camera is for companies that cannot afford millions of dollars’ worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking.  
-## What problem does this Hyperspectral Camera solve?
-It can help oil drillers find oil and other natural resources faster, therefore, saving money. It can also help keep miners safe because with them knowing what is already underground they can to what they need to get to in a shorter amount of time thus they don't have to spend hours in a cave searching and mining 
-## What is the project development roadmap?
+This Hyperspectral Camera is for companies that cannot afford millions of dollars’ worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking. It can help oil drillers find oil and other natural resources faster, therefore, saving money. It can also help keep miners safe because with them knowing what is already underground they can to what they need to get to in a shorter amount of time thus they don't have to spend hours in a cave searching and mining 
+## Development roadmap?
 Week One- Introduction to project/ Brainstorming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work
 Week Two- Printing pieces/Testing/ Modeling hard-where for final project
 Week Three- Continue modeling/ taking pictures with prototype/ Program a system for us to view the pictures.
