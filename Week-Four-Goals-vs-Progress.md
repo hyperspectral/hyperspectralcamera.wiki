@@ -1,6 +1,5 @@
 ## Goals for the Week
-* Case Design to hold all components
-* Pictures
+* Design case to hold all components
 * 
 * 
 * 
