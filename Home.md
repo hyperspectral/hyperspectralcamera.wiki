@@ -12,7 +12,8 @@ This Hyperspectral Camera is for companies that cannot afford millions of dollar
 * Week Two- Printing pieces/Testing/ Modeling hard-where for final project
 * Week Three- Continue modeling/ taking pictures with prototype/ Program a system for us to view the pictures.
 * Week Four- Continue programming/ printing hardware/ Taking pictures with a final prototype. 
-* Week Five-Creating poster/ Start writing Simens competition paper/ Tweaking final prototype if needed.## What 3D Modeling Software Package is used for the 3D Models and Why?
+* Week Five-Creating poster/ Start writing Simens competition paper/ Tweaking final prototype if needed.
+
 The software that is used in order to develop the 3D Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is accessible to anyone who wishes to download. It is a free application and internet is not required to work this software.
 
 ##  Parts of Hyperspectral Camera
