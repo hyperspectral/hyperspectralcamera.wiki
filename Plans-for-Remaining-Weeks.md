@@ -8,7 +8,7 @@
 
 ## **Documentation of Weekly Progress:** 
 * [Week One](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-One-Goals-vs-Progress)
-* Week Two
+* [Week Two](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Two-Goals-vs-Progress)
 * Week Three
 * Week Four
 * Week Five
