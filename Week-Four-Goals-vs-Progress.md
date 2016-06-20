@@ -4,4 +4,4 @@
 * 
 * 
 * 
-Continue programming/ printing hard-ware/ Taking pictures with a final prototype.
+Continue programming/ printing hardware/ Taking pictures with a final prototype.
