@@ -15,6 +15,6 @@ This Hyperspectral Camera is for companies that cannot afford millions of dollar
 * Week Five-Creating poster/ Start writing Simens competition paper/ Tweaking final prototype if needed.## What 3D Modeling Software Package is used for the 3D Models and Why?
 The software that is used in order to develop the 3D Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is accessible to anyone who wishes to download. It is a free application and internet is not required to work this software.
 
-##  Parts used for this Hyperspectral Camera
+##  Parts of Hyperspectral Camera
 * [Lenses](Lenses)
 * [Double Axis Diffraction Grating](https://github.com/hyperspectral/hyperspectralcamera/wiki/Diffraction-Grating)
