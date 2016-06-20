@@ -1,3 +1,4 @@
+## **Procedures:**
 - Test variables including: distance of pieces, aperture position and size, lens orientation (front, back), diffraction grating orientation (front, back, upside down), distance from subject, camera type
 - Create chart as such:
 
@@ -12,3 +13,7 @@
 - Continue this process for remaining categories (LENS B to Aperture, Diffraction grating to LENS B, Camera to Diffraction grating) Example of process below:
 
 (insert example table)
+
+##**"Good Image Quality":**
+-According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspecteal camera should be an image that reconstructs the light into a sort of cross pattern. 
+-
