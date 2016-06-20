@@ -12,7 +12,6 @@
 * Week Three
 * Week Four
 * Week Five
-* Week Six
 
 
 
