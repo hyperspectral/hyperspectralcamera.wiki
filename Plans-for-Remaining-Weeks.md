@@ -4,10 +4,9 @@
 - Create questions and sub-questions for the SIEMENS paper using information gathered (most of the “[[Distance Testing|Distance Testing Procedures]]” data for the camera’s components will compose paper and answer questions)
 - Organize all information and files into a Open Source format to make available to the public
 - Code a program to allow for viewing of processed photographs from camera
-- 
 
 
-## **Documentation of Weekly Progress:
+## **Documentation of Weekly Progress:** 
 * Week One 
 * Week Two
 * Week Three
