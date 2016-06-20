@@ -4,3 +4,5 @@
 * 
 * 
 Continue programming/ printing hardware/ Taking pictures with a final prototype.
+
+## Actual Progress
