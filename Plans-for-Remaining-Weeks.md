@@ -3,6 +3,8 @@
 - Document each week’s progress as a “What We Wanted to Do vs What We Did” format, timeline for the week showing what we wanted to accomplish
 - Create questions and sub-questions for the SIEMENS paper using information gathered (most of the “Distance Testing” data for the camera’s components will compose paper and answer questions)
 
+
+[[Distance Testing|Distance Testing Procedures]]
 ## **
 
 
