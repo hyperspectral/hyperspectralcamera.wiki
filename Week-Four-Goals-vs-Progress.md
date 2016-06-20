@@ -1,2 +1,7 @@
 ## Goals for Week Four
-Week Four- Continue programming/ printing hard-where/ Taking pictures with a final prototype.
+* 
+* 
+* 
+* 
+* 
+Continue programming/ printing hard-ware/ Taking pictures with a final prototype.
