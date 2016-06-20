@@ -1,6 +1,6 @@
 ## Goals for Week Four
-* 
-* 
+* Case Design to hold all components
+* Pictures
 * 
 * 
 * 
