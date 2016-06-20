@@ -10,8 +10,8 @@ It can help oil drillers find oil and other natural resources faster therfore sa
 Week One- Introduction to project/ Brain storming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work
 Week Two- Printing pieces/Testing/ Modeling hard-where for final project
 Week Three- Continue modeling/ Taking pictures with prototype/ Program a system for us to view the pictures.
-Week Four-
-Week Five-
+Week Four- Continue programming/ Printing hard-where/ Taking pictures with final prototype. 
+Week Five-Creating poster/ Start writing Simens competition paper/ Tweaking final prototype if needed.
 ## What 3D Modeling Software Package is used for the 3D Models and Why?
 The software that is used in order to develop the 3d Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is acssible to anyone who wishes to downolad. It is a free application and internet is not required to work this software.
 ## Parts
