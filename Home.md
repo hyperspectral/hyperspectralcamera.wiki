@@ -1,3 +1,4 @@
+![Hyperspectral Camera](http://images.pcworld.com/images/article/2011/12/cutaway-6632244.jpg)
 ## What is a Hyperspectral Camera?
 A Hyperspectral Camera is a device capable of collecting information from different wavelengths of the electromagnetic spectrum. It collects the spectral content of each pixel, by doing so it develops a 2D image. 
 ## What is this Hyperspectral Camera for?
