@@ -11,11 +11,11 @@ This Hyperspectral Camera is for companies that cannot afford millions of dollar
 <p align="center">  <img src="http://cdn.phys.org/newman/gfx/news/hires/2011/2-conservingbi.jpg">
 
 ## Development Roadmap
-* Week One- Introduction to project/ Brainstorming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work
-* Week Two- Printing pieces/Testing/ Modeling hard-where for final project
-* Week Three- Continue modeling/ taking pictures with prototype/ Program a system for us to view the pictures.
-* Week Four- Continue programming/ printing hardware/ Taking pictures with a final prototype. 
-* Week Five-Creating poster/ Start writing Siemens competition paper/ Tweaking final prototype if needed.
+* [Week One](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-One-Goals-vs-Progress)- Introduction to project/ Brainstorming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work
+* [Week Two](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Two-Goals-vs-Progress)- Printing pieces/Testing/ Modeling hard-where for final project
+* [Week Three](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Three-Goals-vs-Progress)- Continue modeling/ taking pictures with prototype/ Program a system for us to view the pictures.
+* [Week Four](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Four-Goals-vs-Progress)- Continue programming/ printing hardware/ Taking pictures with a final prototype. 
+* [Week Five](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Five-Goals-vs-Progress)-Creating poster/ Start writing Siemens competition paper/ Tweaking final prototype if needed.
 
 The software that is used in order to develop the 3D Models is FreeCAD (http://www.freecadweb.org/). FreeCAD is an open source application that is accessible to anyone who wishes to download. It is a free application and internet is not required to work this software.
 
