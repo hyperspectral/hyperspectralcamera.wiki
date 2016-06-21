@@ -5,4 +5,4 @@
 * Take pictures to get a visual of camera's effectiveness
 * Begin SEISMIC research paper if possible
 
-:
+:wrench: :warning: PAGE STILL BEING UPDATED! :warning: :nut_and_bolt: 
