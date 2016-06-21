@@ -1,7 +1,7 @@
 ## **Goals For the Course of 5-Weeks**
 - Plan the following week’s goals for the project (ex. Plan Week-2 in Week-1)
 - Document each week’s progress as a “What We Wanted to Do vs What We Did” format, timeline for the week showing what we wanted to accomplish
-- Create questions and sub-questions for the SIEMENS paper using information gathered (most of the “[[Distance Testing|Distance Testing Procedures]]” data for the camera’s components will compose paper and answer questions)
+- Create questions and sub-questions for the Siemens paper using information gathered (most of the “[[Distance Testing|Distance Testing Procedures]]” data for the camera’s components will compose paper and answer questions)
 - Organize all information and files into an Open Source format to make available to the public
 - Code a program to allow for viewing of processed photographs from camera
 
