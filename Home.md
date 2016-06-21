@@ -6,7 +6,7 @@ A Hyperspectral Camera is a device capable of collecting information from differ
 
 <p align="center">  <img src="http://www.ekonext.com/_image/resource%20pics/human%20visual.jpg">
 
-This Hyperspectral Camera is for companies that cannot afford millions of dollars’ worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking. It can help oil drillers find oil and other natural resources faster, therefore, saving money. It can also help keep miners safe because with them knowing what is already underground they can to what they need to get to in a shorter amount of time therefore they don't have to spend hours in a cave searching and mining 
+This Hyperspectral Camera is for companies that cannot afford millions of dollars’ worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking. It can help oil drillers find oil and other natural resources faster, therefore, saving money. It can also help keep miners safe because with them knowing what is already underground they can to what they need to get to in a shorter amount of time, therefore, they don't have to spend hours in a cave searching and mining.
 
 <p align="center">  <img src="http://cdn.phys.org/newman/gfx/news/hires/2011/2-conservingbi.jpg">
 
