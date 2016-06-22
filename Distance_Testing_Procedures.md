@@ -18,7 +18,7 @@
 (insert example table)
 
 | LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating | Diffraction Grating to Camera | Camera Type | Image Width in Pixels |
-| :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | 40 mm | 40 mm | 0 mm  | 0 mm  | iPhone Camera |
 | 45 mm | 45 mm | 5 mm  | 5 mm  | 
 | 50 mm | 50 mm | :---: | 10 mm | 
