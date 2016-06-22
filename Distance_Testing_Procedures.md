@@ -18,9 +18,9 @@
 (insert example table)
 
 | LENS A to Aperture | Aperture to LENS B |
-| :---: |
-| 40 mm |
-| 45 mm |
+| :---: | :---: |
+| 40 mm | 45 mm |
+| 45 mm | 45 mm |
 | 50 mm |
 
 ##**"Good Image Quality":**
