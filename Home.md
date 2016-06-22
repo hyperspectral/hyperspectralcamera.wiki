@@ -3,7 +3,6 @@
 
 <p align="center">[Source Image 1](http://www.techhive.com/article/246543/researchers_hack_a_dslr_into_a_hyperspectral_imager.html)
 
-## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
 
 ## Hyperspectral Camera
 A Hyperspectral Camera is a device capable of collecting information from different wavelengths of the electromagnetic spectrum. It collects the spectral content of each pixel, by doing so it develops a 2D image. The goal for the hyperspectral camera is to obtain a spectrum of color of visible light that the human eye cannot see. By breaking down the spectrum it is able to go beyond what is visible With the purpose of finding objects, identifying materials, or detecting processes at which a material or object goes through.
