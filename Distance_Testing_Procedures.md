@@ -19,7 +19,7 @@
 
 | LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating |
 | :---: | :---: | :---: | :---: | :---: |
-| 40 mm | 40 mm |    mm |
+| 40 mm | 40 mm | 0 mm  |
 | 45 mm | 45 mm |
 | 50 mm | 50 mm |
 
