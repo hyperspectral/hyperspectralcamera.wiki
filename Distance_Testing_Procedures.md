@@ -18,7 +18,6 @@
 | 40 mm |
 | 45 mm | 
 | 50 mm |
-These are distances that we tested to get the correct measurement between the Aperture and the first LENS that produces the clearest image.
 
 | Aperture to LENS B |
 | :---: |
