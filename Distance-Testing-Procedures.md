@@ -13,6 +13,7 @@
 - Continue this process for remaining categories (LENS B to Aperture, Diffraction grating to LENS B, Camera to Diffraction grating) Example of process below:
 
 | LENS A to Aperture | Aperture to LENS B |LENS B to Diffraction Grating |Diffraction Grating to Camera| Camera Type| Image Width in Pixels| Image Height in Pixels| Overall Image Quality| Distance to Blue Edge | Distance to Red Edge | Length of Detectable Spectrum |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 (insert example table)
 
