@@ -1,7 +1,7 @@
 ## **Goals for the Week:**
 * Introduction and explanation of Hyperspectral camera project
 * Brainstorm and design Optical Mounts
-* Document current and future work on [GitHub Wiki](https://github.com/hyperspectral/hyperspectralcamera/wiki)
+* Document current work on [GitHub Wiki](https://github.com/hyperspectral/hyperspectralcamera/wiki)
 * Create Wiki pages for parts of Hyperspectral camera and anticipated process for testing quality of camera
 * Have Optical Mounts for testing printed by June 17th 
 
@@ -22,6 +22,6 @@ However, when it came time to print the pieces, each mount was approximated to t
 
 * **Creating & Editing the GitHub Wiki:**  
 
-
+In order to organize the literature created during this research project, the GitHub Wiki will be used to keep track of agenda items and how much progress are made to those goals. We have also created pages on the parts included in the hyperspectral camera and what a hyperspectral camera is itself. The wiki not only allows us to easily store our research and results, but it also makes the information quickly available to the public for others to expound upon the project. Since we wanted all information available for OpenSource, GitHub repositories are also being used to store files such as the 3D prints, revisable versions of the 3D models, and coding for the image processor. 
 
 
