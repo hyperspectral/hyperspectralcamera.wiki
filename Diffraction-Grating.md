@@ -1,4 +1,4 @@
-<img src="http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
+<p align="center> <img src="http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
 
 [Image Source 1](http://labsolutions.com.my/sekolah/physics/diffraction-grating.html)<p align="center">
 </p>
