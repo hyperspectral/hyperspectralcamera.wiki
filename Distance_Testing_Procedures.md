@@ -17,11 +17,11 @@
 
 (insert example table)
 
-| LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating |
+| LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating | Diffraction Grating to Camera |
 | :---: | :---: | :---: | :---: | :---: |
-| 40 mm | 40 mm | 0 mm  |
-| 45 mm | 45 mm | :---: |
-| 50 mm | 50 mm | :---: |
+| 40 mm | 40 mm | 0 mm  | 0 mm  |
+| 45 mm | 45 mm | :---: | 5 mm  |
+| 50 mm | 50 mm | :---: | 10 mm |
 
 ##**"Good Image Quality":**
 -According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspectral camera should be an image that reconstructs the light into a sort of cross pattern. 
