@@ -20,7 +20,7 @@
 | LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating | Diffraction Grating to Camera |
 | :---: | :---: | :---: | :---: | :---: |
 | 40 mm | 40 mm | 0 mm  | 0 mm  |
-| 45 mm | 45 mm | :---: | 5 mm  |
+| 45 mm | 45 mm | 5 mm  | 5 mm  |
 | 50 mm | 50 mm | :---: | 10 mm |
 
 ##**"Good Image Quality":**
