@@ -1,9 +1,7 @@
-<p align="center"> 
-<img src="http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
-</p>
-<p align="center">
-[Image Source 1](http://labsolutions.com.my/sekolah/physics/diffraction-grating.html)<p align="center">
-</p>
+<p align="center"> <http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
+
+<p align="center">[Source Image 1](http://labsolutions.com.my/sekolah/physics/diffraction-grating.html)
+
 In order for the camera to create hyperspectral images, the use of a diffraction grating is required. A diffraction grating, in this case, is a plastic sheet etched with thousands of small parallel lines that are very close together. With so many lines, white light that passes through the filter will be separated based on its respective wavelength of the spectrum. This can also create a very wonderful light show if a laser is passed through a diffraction grating. 
 <p align="center">
 <img src="http://h2physics.org/wp-content/uploads/2009/08/coloredspectrum.jpg" width="400">
