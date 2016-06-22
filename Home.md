@@ -10,7 +10,7 @@ A Hyperspectral Camera is a device capable of collecting information from differ
 
 <p align="center">  <img src="http://www.ekonext.com/_image/resource%20pics/human%20visual.jpg">
 
-<p align="center">[Source Image 1](http://www.ekonext.com/resources%20lighting%20technology/visual%20induction%20lamp%20spectrum.html)
+<p align="center">[Source Image 2](http://www.ekonext.com/resources%20lighting%20technology/visual%20induction%20lamp%20spectrum.html)
 
 ## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
 
