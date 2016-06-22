@@ -18,7 +18,7 @@
 | 40 mm |
 | 45 mm | 
 | 50 mm |
-
+These are distances that we tested to get the correct measurment between the Aperture and the first LENS. 
 | Aperture to LENS B |
 | :---: |
 | 40 mm |
