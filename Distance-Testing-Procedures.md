@@ -77,7 +77,5 @@
 -According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspectral camera should be an image that reconstructs the light into a sort of cross pattern. 
 
 ## **Things to Remember When Taking Pictures:**
-* Make sure the object you wish you take a picture of is either 
-1. In direct sun light
-2. in a clean well-lighted room
+* Make sure the object you wish you take a picture of is either in direct sun light or in a clean well-lighted room.
 * 
