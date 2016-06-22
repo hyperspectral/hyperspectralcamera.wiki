@@ -17,7 +17,7 @@
 
 (insert example table)
 
-| LENS A to Aperture |
+| LENS A to Aperture |  Aperture to LENS B  |
 | :---: |
 | 40 mm |
 | 45 mm |
