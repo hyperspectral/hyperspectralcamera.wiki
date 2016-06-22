@@ -1,4 +1,5 @@
 ## **Procedures:**
+![](http://uploadpie.com/eWdm2)
 - Test variables including distance of pieces, aperture position, and size, lens orientation (front, back), diffraction grating orientation (front, back, upside down), distance from subject, camera type
 - Create chart as such:
 
