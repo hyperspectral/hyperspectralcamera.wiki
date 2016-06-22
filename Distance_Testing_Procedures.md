@@ -35,5 +35,30 @@
 | 0 mm  |
 | 5 mm  | 
 | 10 mm | 
+
+| Camera Type |
+| :---: |
+| iPhone Camera |
+
+| Image Width in Pixels |
+| :---: |
+
+|  Image Height in Pixels |
+| :---: |
+
+| Overall Image Quality |
+| :---: |
+
+| Overall Image Quality |
+| :---: |
+
+| Distance to Blue Edge |
+| :---: |
+
+| Distance to Red Edge |
+| :---: |
+
+| Length of Detectable Spectrum |
+| :---: |
 ##**"Good Image Quality":**
 -According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspectral camera should be an image that reconstructs the light into a sort of cross pattern. 
