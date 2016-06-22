@@ -1,6 +1,6 @@
 <p align="center">
 <img src="http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
-
+[Source Image 5](http://www.carolina.com/physical-science-light-and-optics/diffraction-grating/755230.pr)
 <p align="center"> [Source Image 5](http://www.carolina.com/physical-science-light-and-optics/diffraction-grating/755230.pr)
 
 </p>
