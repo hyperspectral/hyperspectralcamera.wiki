@@ -1,5 +1,6 @@
 <p align="center">
 <img src="http://www.carolina.com/images/product/large/755230_PHY.jpg" width="400">
+
 <p align="center">[Source Image 5](http://www.carolina.com/physical-science-light-and-optics/diffraction-grating/755230.pr)
 </p>
 ## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
