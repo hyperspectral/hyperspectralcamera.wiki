@@ -5,13 +5,14 @@
 * Create Wiki pages for parts of Hyperspectral camera and anticipated process for testing quality of camera
 * Have Optical Mounts for testing printed by June 17th 
 
+___
 ## **Actual Progress & Tasks Completed:**
 
 * **Designing Optical Mounts for Testing:**  
 
 In order to create the mounts for the camera's components, we started to design them with the 3D modeling program FreeCAD. We chose this program because it was free to use and offered the features we needed in order to model the pieces without being too complex. Members then sketched their ideas of how the mounts should be modeled:
 
-(insert sketches from Xavier, Adriana, and Tatiana)
+[<img src="http://uploadpie.com/fWMED">](https://github.com/hyperspectral/hyperspectralcamera/tree/master/sketches/opticalMountsDesignsREV01)
 
 After some evaluation, changes had to be made to the ideas; in the end, the optical mounts would be modeled to have a rail system attaching all the pieces together in a co-linear pattern. The first rail system idea involved using a dovetail track, much like the railing for the scope of a rifle. These pieces below were created to fit this solution:
 
@@ -23,5 +24,4 @@ However, when it came time to print the pieces, each mount was approximated to t
 * **Creating & Editing the GitHub Wiki:**  
 
 In order to organize the literature created during this research project, the GitHub Wiki will be used to keep track of agenda items and how much progress are made to those goals. We have also created pages on the parts included in the hyperspectral camera and what a hyperspectral camera is itself. The wiki not only allows us to easily store our research and results, but it also makes the information quickly available to the public for others to expound upon the project. Since we wanted all information available for OpenSource, GitHub repositories are also being used to store files such as the 3D prints, revisable versions of the 3D models, and coding for the image processor. 
-
 
