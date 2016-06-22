@@ -1,7 +1,7 @@
 
 <p align="center"> <img src="http://images.pcworld.com/images/article/2011/12/cutaway-6632244.jpg">
 
-[Source Image 1](http://www.techhive.com/article/246543/researchers_hack_a_dslr_into_a_hyperspectral_imager.html)
+<p align="center> [Source Image 1] (http://www.techhive.com/article/246543/researchers_hack_a_dslr_into_a_hyperspectral_imager.html)
 ## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
 
 ## Hyperspectral Camera
