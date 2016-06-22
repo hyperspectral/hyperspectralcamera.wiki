@@ -12,12 +12,6 @@
 - If image quality is not satisfying, start adjusting the distance of Aperture to LENS A, either adding or subtracting 5mm increments to the 45mm. While doing this, keep all other distances constant. When changes to image quality improve, continue with the choice of adding or subtracting 5mm until image quality worsens (this point will show that the optimal distance for the piece has been reached, so undo change that dropped quality)
 - Continue this process for remaining categories (LENS B to Aperture, Diffraction grating to LENS B, Camera to Diffraction grating) Example of process below:
 
-| LENS A to Aperture | Aperture to LENS B |LENS B to Diffraction Grating |Diffraction Grating to Camera| Camera Type| Image Width in Pixels| Image Height in Pixels| Overall Image Quality| Distance to Blue Edge | Distance to Red Edge | Length of Detectable Spectrum |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-
-
-
-
 | LENS A to Aperture | Aperture to LENS B | LENS B to Diffraction Grating | Diffraction Grating to Camera | Camera Type | Image Width in Pixels |  Image Height in Pixels | Overall Image Quality | Distance to Blue Edge | Distance to Red Edge | Length of Detectable Spectrum |
 | :---: | :---: | :---: | :---: | :---: | :---: |  :---: | :---: |  :---: | :---: | :---: |
 | 40 mm | 40 mm | 0 mm  | 0 mm  | iPhone Camera |
