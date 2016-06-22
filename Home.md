@@ -3,7 +3,6 @@
 
 <p align="center">[Source Image 1](http://www.techhive.com/article/246543/researchers_hack_a_dslr_into_a_hyperspectral_imager.html)
 
-
 ## Hyperspectral Camera
 A Hyperspectral Camera is a device capable of collecting information from different wavelengths of the electromagnetic spectrum. It collects the spectral content of each pixel, by doing so it develops a 2D image. The goal for the hyperspectral camera is to obtain a spectrum of color of visible light that the human eye cannot see. By breaking down the spectrum it is able to go beyond what is visible With the purpose of finding objects, identifying materials, or detecting processes at which a material or object goes through.
 
@@ -11,14 +10,10 @@ A Hyperspectral Camera is a device capable of collecting information from differ
 
 <p align="center">[Source Image 2](http://www.ekonext.com/resources%20lighting%20technology/visual%20induction%20lamp%20spectrum.html)
 
-## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
-
 This Hyperspectral Camera is for companies that cannot afford millions of dollars’ worth of equipment such as a Hyperspectral Camera. Companies or people doing work related to astronomy, agriculture, surveillance, physics, and cooking. It can help oil drillers find oil and other natural resources faster, therefore, saving money. It can also help keep miners safe because with them knowing what is already underground they can to what they need to get to in a shorter amount of time, therefore, they don't have to spend hours in a cave searching and mining.
 
 <p align="center">  <img src="http://cdn.phys.org/newman/gfx/news/hires/2011/2-conservingbi.jpg">
 <p align="center">[Source Image 3](http://phys.org/news/2011-07-biodiversity-hyperspectral-imaging-analysis.html)
-
-## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
 
 ## Development Roadmap
 * Week One- Introduction to project/ Brainstorming/Creating holders to help us in finding the distance of the pieces that is needed to get the camera to work
@@ -31,8 +26,6 @@ The software that is used in order to develop the 3D Models is FreeCAD (http://w
 
 <p align="center"> <img src="https://opendeveloperfunding.files.wordpress.com/2015/03/quick-shirt-design-21.png">
 <p align="center">[Source Image 4](http://forum.freecadweb.org/viewtopic.php?t=9468&start=50)
-
-## MUST GIVE ATTRIBUTES TO THIS IMAGE AND CREATE A HYPERLINK TO THE ARTICLE
 
 ##  Parts of Hyperspectral Camera
 * [Lenses](Lenses)
