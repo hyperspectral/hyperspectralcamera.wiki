@@ -11,18 +11,8 @@
 
 
 ___
-- Create chart as such:
-
-| LENS A to Aperture | Aperture to LENS B |LENS B to Diffraction Grating |Diffraction Grating to Camera| Camera Type| Image Quality|
-| :-------------: |:-------------:| :-----:|:-----:|:------:|:---------:|
-| 45mm | 45mm | 45mm | 45mm | iPhone Camera| Poor|
-| 50mm | 45mm | 45mm | 45mm | iPhone Camera| Blurry |
-| 55mm | 45mm | 45mm | 45mm | iPhone Camera| Clearer |
-
-- Start test with using labeled focal point distances in mind (45mm) for all pieces
-- If image quality is not satisfying, start adjusting the distance of Aperture to LENS A, either adding or subtracting 5mm increments to the 45mm. While doing this, keep all other distances constant. When changes to image quality improve, continue with the choice of adding or subtracting 5mm until image quality worsens (this point will show that the optimal distance for the piece has been reached, so undo change that dropped quality)
-- Continue this process for remaining categories (LENS B to Aperture, Diffraction grating to LENS B, Camera to Diffraction grating) Example of process below:
-
+* **Distance Test Setup:**
+-
 | LENS A to Aperture |
 | :---: |
 | 40 mm |
