@@ -8,63 +8,9 @@
 1. Attach all the mounts to the dovetail railing by sliding the pieces on from the front. Slide each piece back and forth a few times to allow smooth movement. Use the diagram above to position pieces correctly. 
 1. Lay railing on a flat surface and choose a subject of interest for testing. Place the subject in an area with direct light onto the object; objects without light directly on them may cause problems with diffraction intensity during testing. Make sure the camera is focused on the center square otherwise the picture will come out blurry. "The camera naturally flips the image, you can flip the image right side up in a photo editor software."
 
-
-
 ___
 * **Distance Test Setup:**
--
-| LENS A to Aperture |
-| :---: |
-| 40 mm |
-| 45 mm | 
-| 50 mm |
-
-| Aperture to LENS B |
-| :---: |
-| 40 mm |
-| 45 mm |
-| 50 mm | 
-
-| LENS B to Diffraction Grating |
-| :---: |
-| 0 mm  |
-| 5 mm  |
-| 10 mm |
-
-| Diffraction Grating to Camera |
-| :---: |
-| 0 mm  |
-| 5 mm  | 
-| 10 mm | 
-
-| Camera Type |
-| :---: |
-| :---: |
-
-| Image Width in Pixels |
-| :---: |
-| :---: |
-
-|  Image Height in Pixels |
-| :---: |
-| :---: |
-
-| Overall Image Quality |
-| :---: |
-| :---: |
-
-| Distance to Blue Edge |
-| :---: |
-| :---: |
-
-| Distance to Red Edge |
-| :---: |
-| :---: |
-
-| Length of Detectable Spectrum |
-| :---: |
-| :---: |
-
+![](http://uploadpie.com/OzlMk)
 ___
 ##**Good Image Quality:**
 -According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspectral camera should be an image that reconstructs the light into a sort of cross pattern. 
