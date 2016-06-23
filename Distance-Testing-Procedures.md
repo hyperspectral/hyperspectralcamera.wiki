@@ -41,19 +41,11 @@ ___
 | :---: |
 | :---: |
 
-| iPhone Camera |
-| :---: |
-| :---: |
-
 | Image Width in Pixels |
 | :---: |
 | :---: |
 
 |  Image Height in Pixels |
-| :---: |
-| :---: |
-
-| Overall Image Quality |
 | :---: |
 | :---: |
 
