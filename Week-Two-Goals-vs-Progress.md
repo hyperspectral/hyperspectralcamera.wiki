@@ -14,9 +14,9 @@ By using Lego pieces, paper, tape and two original lens holders we created a tem
 <p align="center">
 ###image
 
-By using this temporary alternative testing was able to commence giving us an idea of what the images will look like and how far the pieces need to be in order to get a good quality image, however, measurements were not recorded.
+By using this temporary alternative tester we observed that the apertures needed to be black in order to produce an image. All aperture piece were colored black in order to accommodate with this new observation. The tester enabled us to get an idea of what the images will look like and how far the pieces need to be in order to get a good quality image, however, measurements were not recorded.
 
 <p align="center">
 ###image
 
-Once the pieces were finalized and printed a box was created from cardboard and white paper to block out excessive light to prevent interference with the image, therefore, creating a more vivid image. Testing officially started June 23 
+Once the pieces were finalized and printed a box was created from cardboard and white paper to block out any excessive light to prevent interference with the image, therefore, creating a more vivid image. All aperture pieces were painted black to accommodate the new observation form the previous tester. 
