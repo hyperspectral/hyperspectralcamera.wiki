@@ -1,9 +1,10 @@
 ##**Picture quality to aperture size:**
 
-5mm
-
-10mm
-
-15mm
-
-20mm
+<p align="center">5mm
+<p align="center">
+<p align="center">10mm
+<p align="center">
+<p align="center">15mm
+<p align="center">
+<p align="center">20mm
+<p align="center">
