@@ -1,4 +1,4 @@
-##**Picture quality to aperture size**
+##*Picture quality to aperture size*
 
 5mm
 
