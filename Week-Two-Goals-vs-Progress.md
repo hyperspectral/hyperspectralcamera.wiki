@@ -9,7 +9,7 @@
 * **Testing 3D printed Optical Mounts**
 
 Due to the multiple design changes of the optical mounts, the mounts weren't finalized and printed until June 23rd. Therefore, an alternative was created until the objects were printed. 
-By using lego pieces, paper, tape and two original lens holders we created 
+By using Lego pieces, paper, tape and two original lens holders we created 
 
 <p align="center">
 ###image
@@ -20,3 +20,6 @@ By using this temporary alternative testing was able to commence giving us an id
 ###image
 
 Once the pieces were finalized and printed a box was created from cardboard and white paper to block out excessive light to prevent interference with the image therefore creating a more vivid picture.
+
+##Testing distance between optical mounts
+
