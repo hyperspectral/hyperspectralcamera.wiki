@@ -12,12 +12,12 @@ ___
 
 In order to create the mounts for the camera's components, we started to design them with the 3D modeling program FreeCAD. We chose this program because it was free to use and offered the features we needed in order to model the pieces without being too complex. Members then sketched their ideas of how the mounts should be modeled:
 
-[<img src="http://uploadpie.com/quleb">](https://github.com/hyperspectral/hyperspectralcamera/tree/master/sketches/opticalMountsDesignsREV01)
+[<img src="https://s32.postimg.org/6f6ii6zg5/IMG_2442.jpg">](https://github.com/hyperspectral/hyperspectralcamera/tree/master/sketches/opticalMountsDesignsREV01)
 <p align="center"> *Click image for sketches* </p>
 
 After some evaluation, changes had to be made to the ideas; in the end, the optical mounts would be modeled to have a rail system attaching all the pieces together in a co-linear pattern. The first rail system idea involved using a dovetail track, much like the railing for the scope of a rifle. These pieces below were created to fit this solution:
 
-[<img src="http://uploadpie.com/SnBzP">](https://github.com/hyperspectral/hyperspectralcamera/tree/master/sketches/opticalMountsDesignsREV03)
+[<img src="https://s31.postimg.org/jmqow140r/IMG_2448.jpg">](https://github.com/hyperspectral/hyperspectralcamera/tree/master/sketches/opticalMountsDesignsREV03)
 <p align="center"> *Click image for sketches* </p>
 
 However, when it came time to print the pieces, each mount was approximated to take about 10 hours to print due to the high amounts of material needed. So modeling the pieces after an example from one of the mentors, the mounts were slimmed down to just the necessary part; the thickness of the pieces was reduced to 5mm, heights dropped about 25mm, and the widths were slimmed down about 20mm. These were the final mounts below, along with their respective railing:
