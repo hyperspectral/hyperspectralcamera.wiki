@@ -12,11 +12,11 @@ Due to the multiple design changes of the optical mounts, the mounts weren't fin
 By using lego pieces, paper, tape and two original lens holders we created 
 
 <p align="center">
-<image>
+###image
 
 By using this temporary alternative testing was able to commence giving us an idea of what the images will look like and how far the pieces need to be in order to get a good image.
 
 <p align="center">
-<image>
+###image
 
 Once the pieces were finalized and printed a box was created from cardboard and white paper to block out excessive light to prevent interference with the image therefore creating a more vivid picture.
