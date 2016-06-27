@@ -20,6 +20,3 @@ By using this temporary alternative testing was able to commence giving us an id
 ###image
 
 Once the pieces were finalized and printed a box was created from cardboard and white paper to block out excessive light to prevent interference with the image therefore creating a more vivid picture.
-
-##Testing distance between optical mounts
-
