@@ -2,7 +2,7 @@
 
 
 <p align="center">5mm
-<p align="center">**ADD IMAGE**
+<p align="center">*ADD IMAGE**
 <p align="center">10mm
 <p align="center">
 <p align="center">15mm
