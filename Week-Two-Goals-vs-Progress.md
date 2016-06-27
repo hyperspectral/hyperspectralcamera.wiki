@@ -6,6 +6,10 @@
 * Begin SEISMIC research paper if possible
 
 ## Actual Progress & Tasks Completed:
+* **Finalize design on optical mounts and 3D print models**
+
+
+
 * **Testing 3D printed Optical Mounts**
 
 Due to the multiple design changes of the optical mounts, the mounts weren't finalized and printed until June 23rd. Therefore, an alternative was created until the objects were printed. 
