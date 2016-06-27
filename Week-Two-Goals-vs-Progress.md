@@ -11,7 +11,7 @@
 Due to the multiple design changes of the optical mounts, the mounts weren't finalized and printed until June 23rd. Therefore, an alternative was created until the objects were printed. 
 By using lego pieces, paper, tape and two original lens holders we created 
 
-![](https://photos.google.com/photo/AF1QipOvFFWQ_a-8ZnvrB_VBwkYhaJlFpVnLJ2rPefv1)
+![Pic](20160627_123910.jpg)
 
 By using this temporary alternative testing was able to commence giving us an idea of what the images will look like and how far the pieces need to be in order to get a good image.
 
