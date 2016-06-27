@@ -14,5 +14,5 @@ By using lego pieces, paper, tape and two original lens holders we created
 <img src="https://photos.google.com/share/AF1QipOIvR3vwXFDurDD2-BY_V_Nz-qea4FcjVcEWnuEBOlZgMCI5YUC_XyDc_brTb8WQw/photo/AF1QipPG9-cMw2qX1EVLMnGOmE1P_ABJXiSUhN709IV9?key=QVY2RE9OejJkaW5tdjNpaTdNSnEzX2lVZ3lmeS13.jpg">
 
 By using this temporary alternative testing was able to commence giving us an idea of what the images will look like and how far the pieces need to be in order to get a good image.
-<img src="https://photos.google.com/share/AF1QipOIvR3vwXFDurDD2-BY_V_Nz-qea4FcjVcEWnuEBOlZgMCI5YUC_XyDc_brTb8WQw/photo/AF1QipPG9-cMw2qX1EVLMnGOmE1P_ABJXiSUhN709IV9?key=QVY2RE9OejJkaW5tdjNpaTdNSnEzX2lVZ3lmeS13">
+<img src="https://goo.gl/photos/zb4FYPvJJrRz59sRA">
 Once the pieces were printed and finalized we had to create a box that was able to block out light so the picture could come out clearer. 
