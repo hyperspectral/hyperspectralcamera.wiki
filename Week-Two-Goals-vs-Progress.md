@@ -19,4 +19,4 @@ By using this temporary alternative testing was able to commence giving us an id
 <p align="center">
 [[AF1QipM74wTinEoP1yqn2s34Du6ILbt2v7-eIWp0huQ3.jpg]]
 
-Once the pieces were printed and finalized we had to create a box that was able to block out light so the picture could come out clearer. 
+Once the pieces were finalized and printed a box was created from cardboard and white paper to block out excessive light to prevent interference with the image therefore creating a more vivid picture.
