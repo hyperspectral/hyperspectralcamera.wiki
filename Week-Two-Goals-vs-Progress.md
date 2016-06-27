@@ -14,3 +14,4 @@ By using lego pieces, paper, tape and two original lens holders we created
 
 By using this temporary alternative testing was able to commence giving us an idea of what the images will look like and how far the pieces need to be in order to get a good image.
 
+Once the pieces were printed and finalized  
