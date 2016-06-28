@@ -25,11 +25,11 @@ ___
 
 **4.** In the table, hypothesize various combinations for the distances between the mounts. To start, try using the focal point distance for the space between the lenses and the aperture. 
 
-**5.** Place the camera against the back end of the mounts' railing with the camera centered with the lenses and aperture. Focus the camera and take 2-3 pictures with the mounts in their set positions based on the table. 
+**5.** Place the camera against the back end of the mounts' railing with the camera centered with the lenses and aperture. Focus the camera and take 2-3 pictures with the mounts in their positions based on the table. 
 
-**6.** Review the pictures taken. Rate them on a scale of A-F using the guidelines described in the section below. Based on the given grade's guidelines, make adjustments to the pieces by either decreasing or increasing the distance from the camera by increments of 10mm. 
+**6.** Review the pictures taken. According to the guidelines in the section below, make adjustments to the distance between the camera and the mounts with increments of 10mm. 
 
-**7.** Repeat steps 4-6 until the rating of the pictures become better on the scale. If stuck between an A or B rating, trying using smaller increment changes, such as 5mm. Remember to make the adjustments based off of what the camera sees and not the eye, since your vision through the camera will not exactly go with the camera. 
+**7.** Repeat steps 4-6 until the rating of the pictures become better on the scale. If some aspects of the pictures can still be improved, use smaller increments such as 5mm for changes. Remember to make the adjustments based off of what the camera sees and not the eye, since your vision through the camera will not exactly go with the camera. 
 
 ****NOTES:****
 
@@ -40,10 +40,32 @@ ___
 
 ___
 ##**Good Image Quality:**
+
 - According to the article ["Practical Spectral Photography"](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.248.6334&rep=rep1&type=pdf), an effective raw output of the hyperspectral camera should be an image that reconstructs the light into a sort of cross pattern. 
 - The boxes on the sides of the center square should have connecting edges; for example, the right edge of the left box should be connected to the left edge of the center box.
 - The brighter the scene is, the more visible the spectrums surrounding the center square will be. 
 
 ___
-##**Grading Scale for Pictures Taken:**
-A- 
+##**Guidelines for Pictures Taken:**
+Image is Extremely Blurry, No Focus, Objects in Image Indistinguishable
+Increase/Decrease Distance between LENS B and camera	
+
+Lens Mount Visible in Picture
+Decrease distance between LENS A and camera
+If only a side of the holder is visible, adjust alignment of camera to be centered with lenses and aperture
+
+Frame around the Scene is too Big, Light Spectrums Overlap too much of Center Image
+Decrease size of Aperture hole (ex: Go from 10mm to 5mm square)
+
+Frame around the Scene is too Small, Gap Between Center Image and Light Spectrum too Large
+Increase size of Aperture hole (ex: Go from 3mm to 5mm square)
+
+Edges of Aperture Holder Visible, Picture Not Entirely Filled by Aperture
+Decrease distance between Aperture holder and camera
+
+Light Spectrums Seem Short Width Wise (along the bottom)
+Increase Distance between Aperture holder and camera
+
+Image too Dark/Light 
+
+
