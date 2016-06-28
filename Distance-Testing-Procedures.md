@@ -69,3 +69,17 @@ Increase Distance between Aperture holder and camera
 Image too Dark/Light 
 
 
+
+
+
+
+
+
+9.5 cm from camera to LENS B
+4.5 cm from camera to Aperture
+1.5 cm from camera to LENS A
+0.5 cm from camera to diffraction grating
+
+*add picture numbers to spread sheet*
+*analysis = count pixels*
+
