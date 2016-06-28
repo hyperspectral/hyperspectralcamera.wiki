@@ -35,6 +35,7 @@ ___
 
 - In order to make the spectrums on the sides of the center image more visible, create a 3-walled casing in order to block excess light from the sides and top. This 3-wall case will also allow for easy removal to adjust the optical mounts as well. 
 - It is helpful to have an extra light source, such as a bright flashlight, when taking pictures in environments with less light. When the area is dark the light spectrums are very hard to see. 
+- Some phones, such as the iPhone, can have exposure settings adjusted. If the picture seems too bright or too dark, adjust exposure settings accordingly. 
 
 ___
 ##**Good Image Quality:**
