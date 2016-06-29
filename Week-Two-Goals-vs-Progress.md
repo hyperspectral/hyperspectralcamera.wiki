@@ -7,6 +7,7 @@
 
 ## Actual Progress & Tasks Completed:
 * **Finalize design on optical mounts and 3D print models**
+
 Optical mounts were not finalized and printed until June 23rd. Design of the mounts were changed multiple times in different ways to design a sturdy mount that won't use a lot of material and is movable. 
 
 * **Testing 3D printed Optical Mounts**
