@@ -30,3 +30,4 @@ The software that is used in order to develop the 3D Models is FreeCAD (http://w
 ##  Parts of Hyperspectral Camera
 * [Lenses](Lenses)
 * [Double Axis Diffraction Grating](https://github.com/hyperspectral/hyperspectralcamera/wiki/Diffraction-Grating)
+* [Raspberry Pi & Camera Module](https://github.com/hyperspectral/hyperspectralcamera/wiki/Raspberry-Pi-&-Camera-Module)
