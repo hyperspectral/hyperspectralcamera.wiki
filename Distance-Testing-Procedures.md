@@ -47,39 +47,31 @@ ___
 
 ___
 ##**Guidelines for Pictures Taken:**
-Image is Extremely Blurry, No Focus, Objects in Image Indistinguishable
+
+- **Image is Extremely Blurry, No Focus, Objects in Image Indistinguishable**
+
 Increase/Decrease Distance between LENS B and camera	
 
-Lens Mount Visible in Picture
+- **Lens Mount Visible in Picture**
+
 Decrease distance between LENS A and camera
+
 If only a side of the holder is visible, adjust alignment of camera to be centered with lenses and aperture
 
-Frame around the Scene is too Big, Light Spectrums Overlap too much of Center Image
+- **Frame around the Scene is too Big, Light Spectrums Overlap too much of Center Image**
+
 Decrease size of Aperture hole (ex: Go from 10mm to 5mm square)
 
-Frame around the Scene is too Small, Gap Between Center Image and Light Spectrum too Large
+- **Frame around the Scene is too Small, Gap Between Center Image and Light Spectrum too Large**
+
 Increase size of Aperture hole (ex: Go from 3mm to 5mm square)
 
-Edges of Aperture Holder Visible, Picture Not Entirely Filled by Aperture
+- **Edges of Aperture Holder Visible, Picture Not Entirely Filled by Aperture**
+
 Decrease distance between Aperture holder and camera
 
-Light Spectrums Seem Short Width Wise (along the bottom)
+- **Light Spectrums Seem Short Width Wise (along the bottom)**
+
 Increase Distance between Aperture holder and camera
 
-Image too Dark/Light 
-
-
-
-
-
-
-
-
-9.5 cm from camera to LENS B
-4.5 cm from camera to Aperture
-1.5 cm from camera to LENS A
-0.5 cm from camera to diffraction grating
-
-*add picture numbers to spread sheet*
-*analysis = count pixels*
 
