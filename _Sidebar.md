@@ -8,4 +8,4 @@
 + [Week Five Goals vs. Progress](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Five-Goals-vs-Progress)
 + [Part: Diffraction Grating](https://github.com/hyperspectral/hyperspectralcamera/wiki/Diffraction-Grating)
 + [Part: Lenses](https://github.com/hyperspectral/hyperspectralcamera/wiki/Lenses)
-+ [Part: Raspberry Pi & Camera Module](https://github.com/hyperspectral/hyperspectralcamera/wiki/Part:-Raspberry-Pi-&-Camera-Module)
++ [Part: Raspberry Pi & Camera Module](https://github.com/hyperspectral/hyperspectralcamera/wiki/Raspberry-Pi-&-Camera-Module)
