@@ -8,17 +8,14 @@
 ## Actual Progress & Tasks Completed:
 * **Completed Design on Optical Mounts**
 
-Optical mounts were not finalized and printed until June 23rd. Design of the mounts were changed multiple times in different ways to design a sturdy mount that won't use a lot of material and is movable. 
+Optical mounts were not finalized and printed until June 23rd. After 3-4 design revisions, a final product was finally printable and capable of performing the tasks needed. Our final design was a combination of the dovetail railings and the slim versions of the pieces. These pieces were able to be printed quickly over night and used the minimal amount of material to avoid waste.  
 
 * **Testing 3D Printed Optical Mounts**
 
-Due to the multiple design changes of the optical mounts an alternative was created until the objects were printed. 
-By using Lego pieces, paper, tape and two original lens holders we created a temporary tester that enabled us to carry on with our process.
+While the pieces were being remodeled and printed, a temporary rail system was created to proceed with some testing. We were able to get a feel of what we had to do for our real testing procedures, and what effects the different pieces had on the camera's output. The temporary system was created from tape, Legos, and sheets of copy paper. See below:
 
 ![](https://s31.postimg.org/6xq0gkp8b/IMG_2588.jpg)
 
-By using this temporary alternative tester we observed that the apertures needed to be black in order to produce an image. All aperture piece were colored black in order to accommodate with this new observation. The tester enabled us to get an idea of what the images will look like and how far the pieces need to be in order to get a good quality image, however, measurements were not recorded.
+One other observation made during our temporary testing was that black apertures provided a more visible light spectrum in the pictures. We decided to compare a black aperture to a white one of the same size and it showed that our observation was true. As we did more tests to see any other note worthy attributes, we found that abundant lighting was also needed. During these test, measurements were not officially recorded. However this gave an estimate as to where to start our actual testing. Once the pieces were finalized and printed a box was created from cardboard and white paper to block out any excessive light to prevent interference with the image, therefore, creating a more vivid image.
 
-![](https://s31.postimg.org/44rdrlvwb/IMG_2578.jpg)
-
-Once the pieces were finalized and printed a box was created from cardboard and white paper to block out any excessive light to prevent interference with the image, therefore, creating a more vivid image. All aperture pieces were painted black to accommodate the new observation form the previous tester. 
+![](https://s32.postimg.org/jtxxdvlbp/IMG_2485.jpg?3)
