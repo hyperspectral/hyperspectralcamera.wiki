@@ -15,7 +15,7 @@
 ___
 ## **Distance Test Setup:**
 
-![](https://s32.postimg.org/6plfasmcl/spread.png)
+[<img src="https://s32.postimg.org/6plfasmcl/spread.png">](https://github.com/hyperspectral/hyperspectralcamera/blob/master/models/testing_table.xlsx)
 
 **1.** Download or recreate an Excel spreadsheet as the one above; for now just copy the headers. When adding values later to the table, do not include the units because it will make analyzing the information harder later on. 
 
