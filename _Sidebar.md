@@ -1,5 +1,6 @@
 + [Home](https://github.com/hyperspectral/hyperspectralcamera/wiki)
 + [Distance Testing Procedures](https://github.com/hyperspectral/hyperspectralcamera/wiki/Distance-Testing-Procedures)
++ [Camera Output Analysis Process](https://github.com/hyperspectral/hyperspectralcamera/wiki/Camera-Output-Analysis-Process)
 + [Plans for Remaining Weeks](https://github.com/hyperspectral/hyperspectralcamera/wiki/Plans-for-Remaining-Weeks)
 + [Week One Goals vs. Progress](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-One-Goals-vs-Progress)
 + [Week Two Goals vs. Progress](https://github.com/hyperspectral/hyperspectralcamera/wiki/Week-Two-Goals-vs-Progress)
