@@ -6,6 +6,7 @@
 ## **Actual Progress & Tasks Completed:**
 
 * **Analyzing Images:**
-* **Taking Pictures with 
-* **
-* **
+
+
+* **Taking Pictures with final testing prototype with raspberry pi**
+
