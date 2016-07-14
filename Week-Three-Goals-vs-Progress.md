@@ -7,6 +7,6 @@
 
 ## Actual Progress & Tasks Completed:
 * **Took pictures**
-Programmed the raspberry pi and we took pictures with i
+We took pictures with the existing system Programmed the raspberry pi and we took pictures with i
 We used the exposure option in Photoshop to be able to break down the different wavelengths from the pictures that we took.
 * **Started on the lit reviews for the siemens competition.**
