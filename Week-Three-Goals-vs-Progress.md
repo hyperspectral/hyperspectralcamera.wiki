@@ -11,6 +11,8 @@ Once all of the pieces were printed we were able to take pictures with it, but w
 
 * **Programmed Raspberry-pi**
 We decided to programmed a raspberry-pi camera so the entire system could be combined and attach to the final case. The camera also gave us the opportunity to keep everything syteady while we took pictures. Since the camera is so small we were able to connect it to the rail then connect the rail to a tripod so we were able to move the tripod around to the object that we wanted to take a picture of and so we don't have to move the rail whenever we moved a piece. 
+
 * **Analyze pictures**
 At first we tried to find a program that is able to break down the different wave lengths in the pictures that we took, but we found a option in Photoshop that allowed us to break up the different colors in the pictures. 
+
 * **Started on the lit reviews for the siemens competition.**
