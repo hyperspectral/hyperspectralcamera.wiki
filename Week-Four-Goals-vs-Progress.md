@@ -12,7 +12,6 @@ Same as week three
 * **Taking Pictures with final testing prototype with raspberry pi**
 
 Followed the same 
-![](http://i64.tinypic.com/snea21.jpg)
 
-* **Design and model case for final prototype**
+* **Design and print case for final prototype**
 
