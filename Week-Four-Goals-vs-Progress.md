@@ -11,7 +11,7 @@ Same as week three
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
-Followed the same 
+Followed the same rules and guidelines  
 
 * **Design and print case for final prototype**
 
