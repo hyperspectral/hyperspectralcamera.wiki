@@ -51,19 +51,19 @@ On the right hand side of the screen there are three tabs that are labeled Layer
  
 In this image I took off the green and blue colors so that only the red wavelength (650-700 nm) is showing.
  
-![](http://i68.tinypic.com/312ybyq.png)
+![](http://i66.tinypic.com/zybyw8.png)
 
 In this image it shows both the red and blue wavelengths 
 
-![](http://i67.tinypic.com/liro2.png)
+![]()
  
 Once we put the exposure on and we took out the green wavelength from the picture we put down guide lines on where the blue wavelength started and where the red wavelength started and as well and where the entire spectrum ended. Since the blue wavelength started by the edge of the center box we used the same guide line that marked the end of the box. To measure where the blue wavelength started we started the ruler tool at the center of the middle box and we ended it at the guide line that was where the blue wavelength started.
  
-![](http://i65.tinypic.com/290szg2.png)
+![]()
 
 To measure where the red wavelength started we started the ruler tool at the center of the middle box and we ended it at the guide line that was where the red wavelength started.
  
-![](http://i66.tinypic.com/2912pg2.png)
+![]()
 
 To measure the entire spectrum start the ruler tool where the blue wavelength starts and end it where the red wavelength ends.
 
