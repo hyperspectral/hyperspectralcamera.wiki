@@ -16,13 +16,14 @@ We decided to program a raspberry-pi camera so the entire system could be combin
 At first we tried to find a program that is able to break down the different wave lengths in the pictures that we took, but we found a option in Photoshop that allowed us to break up the different colors in the pictures. 
 
 ![](http://i65.tinypic.com/29itqg.png)
+
 Open the image in Photoshop. We are using Adobe Photoshop CC 2014. 
  
-![](https://drive.google.com/open?id=0B_e2wzS4r5Y1TUZGenlRWUZNcFpSTFY1aXpoM21na0dSdGxN)
+![](http://i65.tinypic.com/713b5c.png)
 
 Once the photo is opened in Photoshop we dragged guide lines onto the edges of the center box and set the measurement scale to pixels.
  
-https://drive.google.com/open?id=0B_e2wzS4r5Y1RlB2eXp5UF9tMVBnZEhiem1BeEZNTTlXa0lr
+![](http://i64.tinypic.com/106zfpj.png)
 
 Measure the bottom of the box and divide it by two to find the center of the box. The measurement of the bottom of the box varies. The measurement of the line is at the top next to L1.
  
