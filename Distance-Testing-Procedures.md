@@ -19,7 +19,7 @@ ___
 
 **1.** Download or recreate an Excel spreadsheet as the one above; for now just copy the headers. When adding values later to the table, do not include the units because it will make analyzing the information harder later on. 
 
-**2.** Prepare a scene with a effective lighting and a point of focus. Testing outside works best due to the natural lighting, making the scene more visible through the lens when making adjustments. 
+**2.** Prepare a scene with an effective lighting and a point of focus. Testing outside works best due to the natural lighting, making the scene more visible through the lens when making adjustments. 
 
 **3.** Assemble the optical mounts as instructed above; using a small and sturdy tripod helps steady the camera if a flat surface is not available. 
 
@@ -34,7 +34,7 @@ ___
 ****NOTES:****
 
 - In order to make the spectrums on the sides of the center image more visible, create a 3-walled casing in order to block excess light from the sides and top. This 3-wall case will also allow for easy removal to adjust the optical mounts as well. 
-- It is helpful to have an extra light source, such as a bright flashlight, when taking pictures in environments with less light. When the area is dark the light spectrums are very hard to see. 
+- It is helpful to have an extra light source, such as a bright flashlight when taking pictures in environments with less light. When the area is dark the light spectrums are very hard to see. 
 - Some phones, such as the iPhone, can have exposure settings adjusted. If the picture seems too bright or too dark, adjust exposure settings accordingly. 
 - Color the aperture slides black to increase the visibility of light spectrums in pictures
 
