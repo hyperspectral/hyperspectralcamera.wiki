@@ -15,8 +15,7 @@ We decided to program a raspberry-pi camera so the entire system could be combin
 * **Analyze pictures**
 At first we tried to find a program that is able to break down the different wave lengths in the pictures that we took, but we found a option in Photoshop that allowed us to break up the different colors in the pictures. 
 
-![](<a href="http://tinypic.com?ref=29itqg" target="_blank"><img src="http://i65.tinypic.com/29itqg.png" border="0" alt="Image and video hosting by TinyPic"></a>)
-
+![](http://tinypic.com/r/29itqg/9)
 Open the image in Photoshop. We are using Adobe Photoshop CC 2014. 
  
 ![](https://drive.google.com/open?id=0B_e2wzS4r5Y1TUZGenlRWUZNcFpSTFY1aXpoM21na0dSdGxN)
