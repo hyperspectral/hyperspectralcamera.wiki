@@ -7,6 +7,7 @@
 
 * **Analyzing Images:**
 
+Same as week three
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
