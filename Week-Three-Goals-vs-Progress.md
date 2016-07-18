@@ -13,7 +13,7 @@ Once all of the pieces were printed we were able to take pictures with it, but w
 We decided to program a raspberry-pi camera so the entire system could be combined and attach to the final case. The camera also gave us the opportunity to keep everything steady while we took pictures. Since the camera is so small we were able to connect it to the rail, then connect the rail to a tripod so we were able to move the tripod around to the object that we wanted to take a picture of and so we don't have to move the rail whenever we moved a piece. 
 
 * **Analyze pictures**
-At first we tried to find a program that is able to break down the different wavelengths in the pictures that we took, but we found an option in Photoshop that allowed us to break up the different colors in the pictures. 
+At first, we tried to find a program that is able to break down the different wavelengths in the pictures that we took, but we found an option in Photoshop that allowed us to break up the different colors in the pictures. 
 
 <p align="center">![](http://i68.tinypic.com/33c3uro.png)
 
@@ -21,7 +21,7 @@ Open the image in Photoshop. We are using Adobe Photoshop CC 2014.
  
 <p align="center">![](http://i63.tinypic.com/2qmqn9s.png)
 
-Once the photo is opened in Photoshop we dragged guide lines onto the edges of the center box and set the measurement scale to pixels.
+Once the photo is opened in Photoshop we dragged guidelines onto the edges of the center box and set the measurement scale to pixels.
  
 <p align="center">![](http://i68.tinypic.com/2zeczlt.png)
 
@@ -29,7 +29,7 @@ Measure the bottom of the box and divide it by two to find the center of the box
  
 <p align="center">![](http://i68.tinypic.com/25t8apl.png)
 
-Once the center is found we put a guide line marking the center and from this mark, we use it as a common point in all of the pictures to measure the starting point of the blue wavelength and the starting point of the red wavelength. We are only measuring these two because the blue wavelength is the starting color of the spectrum and red is the ending color of the spectrum.
+Once the center is found we put a guideline marking the center and from this mark, we use it as a common point in all of the pictures to measure the starting point of the blue wavelength and the starting point of the red wavelength. We are only measuring these two because the blue wavelength is the starting color of the spectrum and red is the ending color of the spectrum.
 
 <p align="center">![](http://i64.tinypic.com/20jdoo.jpg)
 
@@ -45,15 +45,15 @@ This is how the image looks once we add the values. As you can see the different
  
 <p align="center">![](http://i65.tinypic.com/rh3mkg.png)
 
-On the right hand side of the screen there are three tabs that are labeled Layers, Channels, and Paths. Click on the channels tab and it will show four colors, RGB (Red, Green, and Blue). In this image I took off the red and green color so that only the blue wavelength (400-450 nm) is showing.
+On the right-hand side of the screen, there are three tabs that are labeled Layers, Channels, and Paths. Click on the channels tab and it will show four colors, RGB (Red, Green, and Blue). In this image, I took off the red and green color so that only the blue wavelength (400-450 nm) is showing.
 
 <p align="center">![](http://i68.tinypic.com/2hi6ow5.png)
 
-In this image I took off the green and blue colors so that only the red wavelength (650-700 nm) is showing.
+In this image, I took off the green and blue colors so that only the red wavelength (650-700 nm) is showing.
  
 <p align="center">![](http://i67.tinypic.com/260wpok.png)
 
-In this image it shows both the red and blue wavelengths 
+In this image, it shows both the red and blue wavelengths 
 
 <p align="center">![](http://i67.tinypic.com/w6trms.png)
 
