@@ -5,3 +5,5 @@
 * Take more pictures with final prototype attached to camera
 
 :no_entry_sign: _**NO PROGRESS MADE IN THIS WEEK YET!**_ :no_entry_sign:
+* **Design and create Poster**
+
