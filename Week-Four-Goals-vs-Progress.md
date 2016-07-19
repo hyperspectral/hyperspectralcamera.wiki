@@ -20,9 +20,9 @@ In order for everything to be solid and have the spaces in-between the pieces fi
 
 Before we got the display screen we had to connect the raspberry pi to display the pictures on the camera and it was not mobile because we had to display the pictures onto the computer and we had to connect it to a power source. So we programmed the Raspberry camera to display all of the pictures that we took with the camera to the Raspberry Pi 7" Touchscreen display screen 
 
-<p align="center">![](http://unipi.technology/wp-content/uploads/Newska3.png)
+<p align="center">![](https://cdn-shop.adafruit.com/970x728/2718-07.jpg)
 
-<p align="center">[Source Image](http://i.ebayimg.com/images/g/DU0AAOSwbYZXT784/s-l1600.jpg)
+<p align="center">[Source Image](https://www.adafruit.com/products/2718?gclid=CjwKEAjwn7e8BRCUqZiP_vnrtBkSJAC_lp4H_7awJXdaO5YnvoDTYQ8b4VrCD3ejWkQ8WxJyS42siBoCmpnw_wcB)
 
 To make it portable we used a RAVPower 16750mAh Deluxe Portable Charger so wherever we go with the camera we don't have to worry about a power scorce.
 
