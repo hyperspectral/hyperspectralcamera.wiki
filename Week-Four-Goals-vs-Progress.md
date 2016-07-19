@@ -22,7 +22,7 @@ Before we got the display screen we had to connect the raspberry pi to display t
 
 <p align="center">![](http://unipi.technology/wp-content/uploads/Newska3.png)
 
-<p align="center">[Source Image](http://www.ebay.com/itm/New-Raspberry-Pi-Official-7-Touch-Screen-Display-10-Finger-Capacitive-Touch/331815457216?_trksid=p2352135.c100338.m3726&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D20150313114020%26meid%3D36c7802dd7db473185eb02852617b7b5%26pid%3D100338%26rk%3D1%26rkt%3D12%26sd%3D272174275458)
+<p align="center">[Source Image](http://i.ebayimg.com/images/g/DU0AAOSwbYZXT784/s-l1600.jpg)
 
 To make it portable we used a RAVPower 16750mAh Deluxe Portable Charger so wherever we go with the camera we don't have to worry about a power scorce.
 
