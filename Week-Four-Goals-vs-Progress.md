@@ -22,3 +22,4 @@ Before we got the display screen we had to connect the raspberry pi to display t
 ![](http://unipi.technology/wp-content/uploads/Newska3.png)
 To make it portable we used a RAVPower 16750mAh Deluxe Portable Charger from http://www.ravpower.com/.
 ![](https://images-na.ssl-images-amazon.com/images/I/51eV4ALZ0sL._SX425_.jpg)
+<p align="center">[Source Image]http://www.ravpower.com/16750mah-portable-charger-2A%20Charger.html
