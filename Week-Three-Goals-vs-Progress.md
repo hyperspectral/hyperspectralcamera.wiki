@@ -17,6 +17,6 @@ We decided to program a raspberry-pi camera so the entire system could be combin
 * **Analyze pictures**
 
 At first, we tried to find a program that is able to break down the different wavelengths in the pictures that we took, but we found an option in Photoshop that allowed us to break up the different colors in the pictures. To analyze the photos taken we used Adobe Photoshop CC 2014. We measured, in pixels, from the center of the center box to the starting point of the blue wavelength and the starting point of the red wavelength, we used guidelines to mark the needed parts. The blue is the beginning of the color spectrum and the red is the end. We exposed the image to make the spectrum more visible to measure. We then measured the entire spectrum from the start of blue wavelength and to end of the red wavelength. After the data is collected it is then recorded onto an excel sheet.
-
+[More detailed Explanation](https://github.com/hyperspectral/hyperspectralcamera/wiki/Camera-Output-Analysis-Process)
 
 * **Started on the lit reviews for the Siemens competition.**
