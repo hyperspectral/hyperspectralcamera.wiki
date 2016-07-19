@@ -7,7 +7,7 @@
 
 * **Analyzing Images:**
 
-We used the same methods that we used in week three. 
+We used the same methods that we used in week three to analyze the pictures. 
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
