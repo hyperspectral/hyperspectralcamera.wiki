@@ -16,59 +16,7 @@ We decided to program a raspberry-pi camera so the entire system could be combin
 
 * **Analyze pictures**
 
-At first, we tried to find a program that is able to break down the different wavelengths in the pictures that we took, but we found an option in Photoshop that allowed us to break up the different colors in the pictures. 
-
-<p align="center">![](http://i64.tinypic.com/259lhlj.png)
-
-Open the image in Photoshop. We are using Adobe Photoshop CC 2014. 
- 
-<p align="center">![](http://i65.tinypic.com/713b5c.jpg)
-
-Once the photo is opened in Photoshop we dragged guidelines onto the edges of the center box and set the measurement scale to pixels.
- 
-<p align="center">![](http://i65.tinypic.com/scqek5.png)
-
-Measure the bottom of the box and divide it by two to find the center of the box. The measurement of the bottom of the box varies. The measurement of the line is at the top next to L1.
- 
-<p align="center">![](http://i68.tinypic.com/15wjeaq.jpg)
-
-Once the center is found we put a guideline marking the center and from this mark, we use it as a common point in all of the pictures to measure the starting point of the blue wavelength and the starting point of the red wavelength. We are only measuring these two because the blue wavelength is the starting color of the spectrum and red is the ending color of the spectrum.
-
-<p align="center">![](http://i64.tinypic.com/20jdoo.jpg)
-
-To get to the exposure tool in Photoshop we went to Image then to adjustments. Once the adjustments tab is opened, we go to exposure to open up the exposure menu.
-
-<p align="center">![](http://i66.tinypic.com/4ptba0.jpg)
-
-Once the exposure menu is opened, we put in 2.5 in exposure to brighten up the image and allowing us to see the pixels clearly. Then we put in -.5 in offset to make the background darker so we can see the pixels clearly.
- 
-<p align="center">![](http://i63.tinypic.com/2eumufk.png)
-
-This is how the image looks once we add the values. As you can see the different color wavelengths are easier to see and easier to pick them out. 
- 
-<p align="center">![](http://i68.tinypic.com/zvx2bl.png)
-
-On the right-hand side of the screen, there are three tabs that are labeled Layers, Channels, and Paths. Click on the channels tab and it will show four colors, RGB (Red, Green, and Blue). In this image, I took off the red and green color so that only the blue wavelength (400-450 nm) is showing.
-
-<p align="center">![](http://i65.tinypic.com/2vvjh3k.png)
-
-In this image, I took off the green and blue colors so that only the red wavelength (650-700 nm) is showing.
- 
-<p align="center">![](http://i65.tinypic.com/347v6dd.png)
-
-In this image, it shows both the red and blue wavelengths 
-
-<p align="center">![](http://i65.tinypic.com/sercle.jpg)
-
-Once we put the exposure on and we took out the green wavelength from the picture we put down guidelines on where the blue wavelength started and where the red wavelength started and as well and where the entire spectrum ended. Since the blue wavelength started from the edge of the center box we used the same guideline that marked the end of the box. To measure where the blue wavelength started, we started the ruler tool at the center of the middle box and we ended it at the guideline that was where the blue wavelength started.
- 
-<p align="center">![](http://i68.tinypic.com/6ft7rd.png)
-
-To measure where the red wavelength started, we started the ruler tool at the center of the middle box and we ended it at the guideline that was where the red wavelength started.
- 
-<p align="center">![](http://i63.tinypic.com/fmj1xx.png)
-
-To measure the entire spectrum start the ruler tool where the blue wavelength starts and end it where the red wavelength ends.
+At first, we tried to find a program that is able to break down the different wavelengths in the pictures that we took, but we found an option in Photoshop that allowed us to break up the different colors in the pictures. To analyze the photos taken we used Adobe Photoshop CC 2014. We measured, in pixels, from the center of the center box to the starting point of the blue wavelength and the starting point of the red wavelength, we used guidelines to mark the needed parts. The blue is the beginning of the color spectrum and the red is the end. We exposed the image to make the spectrum more visible to measure. We then measured the entire spectrum from the start of blue wavelength and to end of the red wavelength. After the data is collected it is then recorded onto an excel sheet.
 
 
 * **Started on the lit reviews for the Siemens competition.**
