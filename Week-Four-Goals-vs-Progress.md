@@ -11,7 +11,6 @@ We used the same methods that we used in week three to analyze the pictures.
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
-We followed the same rules and guidelines that we followed before. 
-
+We followed the same rules and guidelines that we followed before that are described in The Distance Testing Procedures page.
 * **Design and print case for final prototype**
 
