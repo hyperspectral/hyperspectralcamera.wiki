@@ -26,6 +26,6 @@ Before we got the display screen we had to connect the raspberry pi to display t
 
 To make it portable we used a RAVPower 16750mAh Deluxe Portable Charger so wherever we go with the camera we don't have to worry about a power scorce.
 
-<p align="center">![](https://images-na.ssl-images-amazon.com/images/I/51eV4ALZ0sL._SX425_.jpg)
+<p align="center">![](http://www.ravpower.com/media/pic/RP-PB19-16000-6.jpg)
 
 <p align="center">[Source Image](http://www.ravpower.com/16750mah-portable-charger-2A%20Charger.html)
