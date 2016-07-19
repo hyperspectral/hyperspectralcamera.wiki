@@ -4,6 +4,6 @@
 * Make any last minute changes if necessary to final prototype
 * Take more pictures with final prototype attached to camera
 
-:no_entry_sign: _**NO PROGRESS MADE IN THIS WEEK YET!**_ :no_entry_sign:
+## **Actual Progress & Tasks Completed:**
 * **Design and create Poster**
 
