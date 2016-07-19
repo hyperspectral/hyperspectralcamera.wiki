@@ -7,11 +7,11 @@
 
 * **Analyzing Images:**
 
-Same as week three
+We used the same methods that we used in week three.
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
-Followed the same rules and guidelines  
+We followed the same rules and guidelines that we followed before. 
 
 * **Design and print case for final prototype**
 
