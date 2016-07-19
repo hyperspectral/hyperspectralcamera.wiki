@@ -7,7 +7,8 @@
 
 * **Analyzing Images:**
 
-We used the same methods that is described in week three to analyze the pictures. 
+We used the same methods that is described in week three to analyze the pictures.[More detailed Explanation](https://github.com/hyperspectral/hyperspectralcamera/wiki/Camera-Output-Analysis-Process)
+
 
 * **Taking Pictures with final testing prototype with raspberry pi**
 
