@@ -14,3 +14,8 @@ We used the same methods that is described in week three to analyze the pictures
 We followed the same rules and guidelines that we followed before that are described in The Distance Testing Procedures page.
 * **Design case for final prototype**
 
+
+
+* **Programmed the Raspberry Pi 7" Touchscreen display screen**
+
+
