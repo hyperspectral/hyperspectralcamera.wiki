@@ -7,4 +7,5 @@
 ## **Actual Progress & Tasks Completed:**
 * **Design and create Poster**
 * **Finalize design and space in-between pieces.**
+* **Printed case**
 * **End of Program**
