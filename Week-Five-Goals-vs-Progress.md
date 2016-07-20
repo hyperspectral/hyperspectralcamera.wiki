@@ -9,5 +9,5 @@
 * **Finalize space in-between pieces.**
 We found that the best distance measured from the camera is 0mm to the diffraction grating, 5mm to the nearest lens to the camera, 55mm to the aperture, 105mm to the far lens, and both lenses having their 2mm curve facing towards the light. 
 * **Printed case**
-The case was a important piece of the project because it finalized everything and it allowed for little to no movement of the pieces. Allowing for the best image to be taken and produced. We printed the case out of black pla filament to reduce any extra light what can potentially damage the results of the image.
+The case was a important piece of the project because it finalized everything and it allowed for little to no movement of the pieces. Allowing for the best image to be taken and produced. We printed the case out of black PLA filament to reduce any extra light what can potentially damage the results of the image.
 * **End of Program**
