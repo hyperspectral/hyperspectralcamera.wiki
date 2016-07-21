@@ -14,6 +14,6 @@ Once the distance between the optical mounts  was finalized a case was designed 
 * **Print case**
 
 The case is an important part of the project for it finalizes everything and it allows for little to no movement of the pieces. Allowing for the best image to be taken and produced. We printed the case out of black PLA filament to reduce any extra light that can potentially damage the results of the image.
-<a href="http://tinypic.com?ref=e0fj9h" target="_blank"><img src="http://i65.tinypic.com/e0fj9h.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<p align="center"> <a href="http://tinypic.com?ref=e0fj9h" target="_blank"><img src="http://i65.tinypic.com/e0fj9h.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 * **End of Program**
