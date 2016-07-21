@@ -9,8 +9,10 @@
 
 * **Finalize space in-between pieces**
 
-Once the distance between the optical mounts were finalized a case was designed and printed. We found that the best distance measured from the camera is 0mm to the diffraction grating, 5mm to the nearest lens to the camera, 55mm to the aperture, 105mm to the far lens, and both lenses having their 2mm curve facing towards the light. 
+Once the distance between the optical mounts  was finalized a case was designed and printed. We found that the best distance measured from the camera in pixels is 0mm to the diffraction grating, 5mm to the nearest lens to the camera, 55mm to the aperture, 105mm to the far lens, and both lenses having their 2mm curve facing towards the light. 
+
 * **Print case**
 
-The case is an important piece of the project because it finalizes everything and it allowes for little to no movement of the pieces. Allowing for the best image to be taken and produced. We printed the case out of black PLA filament to reduce any extra light what can potentially damage the results of the image.
+The case is an important part of the project for it finalizes everything and it allows for little to no movement of the pieces. Allowing for the best image to be taken and produced. We printed the case out of black PLA filament to reduce any extra light that can potentially damage the results of the image.
+
 * **End of Program**
