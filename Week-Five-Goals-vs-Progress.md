@@ -6,6 +6,7 @@
 
 ## **Actual Progress & Tasks Completed:**
 * **Design and create Poster**
+
 * **Finalize space in-between pieces.**
 
 We found that the best distance measured from the camera is 0mm to the diffraction grating, 5mm to the nearest lens to the camera, 55mm to the aperture, 105mm to the far lens, and both lenses having their 2mm curve facing towards the light. 
