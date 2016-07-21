@@ -10,6 +10,7 @@
 * **Finalize space in-between pieces**
 
 Once the distance between the optical mounts  was finalized a case was designed and printed. We found that the best distance measured from the camera in pixels is 0mm to the diffraction grating, 5mm to the nearest lens to the camera, 55mm to the aperture, 105mm to the far lens, and both lenses having their 2mm curve facing towards the light. 
+<a href="http://tinypic.com?ref=e0fj9h" target="_blank"><img src="http://i65.tinypic.com/e0fj9h.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 * **Print case**
 
