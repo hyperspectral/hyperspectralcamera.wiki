@@ -1,3 +1,5 @@
+[Practical Spectral Photography](https://www.cg.tuwien.ac.at/research/publications/2012/Habel_2012_PSP/Habel_2012_PSP-Draft.pdf)
+
 [LARGE FORMAT CTIS IN REAL TIME: PARALLELIZED ALGORITHMS AND PRECONDITIONING INITIALIZERS](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.330.9574&rep=rep1&type=pdf)
 
 [Kaczmarz Method](https://en.wikipedia.org/wiki/Kaczmarz_method)
