@@ -16,4 +16,6 @@ b = the image of the 1 particular wavelength
 - [BaySpec](http://www.bayspec.com/spectroscopy/oci-uav-hyperspectral-camera/)
 - [Gamaya](http://gamaya.com/)
 - [SpectralCameras](http://www.spectralcameras.com/home)
- - [Hyspex](http://www.hyspex.no/products/)
+- [HySpex](http://www.hyspex.no/products/)
+
+[http://diydrones.com/forum/topics/low-cost-hyperspectral-imager?id=705844%3ATopic%3A1788269&page=1#comments](http://diydrones.com/forum/topics/low-cost-hyperspectral-imager?id=705844%3ATopic%3A1788269&page=1#comments)
