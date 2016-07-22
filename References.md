@@ -2,6 +2,11 @@
 
 [Kaczmarz Method](https://en.wikipedia.org/wiki/Kaczmarz_method)
 
+Ax = b
+A = zero order image
+x = all 1st order images at 1 particular wavelength
+b = the image of the 1 particular wavelength
+
 [CONSTRAINED KACZMARZ’S CYCLIC PROJECTIONS FOR UNMIXING HYPERSPECTRAL DATA](http://www.eurasip.org/Proceedings/Eusipco/Eusipco2013/papers/1569744165.pdf)
 
 [https://inlieuofabettertitle.wordpress.com/2013/02/02/the-kaczmarz-method-for-solving-linear-systems-of-equations/](https://inlieuofabettertitle.wordpress.com/2013/02/02/the-kaczmarz-method-for-solving-linear-systems-of-equations/)
