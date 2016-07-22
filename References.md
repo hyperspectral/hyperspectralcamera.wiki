@@ -13,6 +13,7 @@ b = the image of the 1 particular wavelength
 
 [An all-reflective computed tomography imaging spectrometer](https://static1.squarespace.com/static/522a713fe4b0bb10fba8c377/t/52fef8c4e4b0405f6950165f/1392441540431/An+all-reflective+computed+tomography+imaging+spectrometer-SPIE.pdf)
 
-[BaySpec](http://www.bayspec.com/spectroscopy/oci-uav-hyperspectral-camera/)
-[Gamaya](http://gamaya.com/)
-[SpectralCameras](http://www.spectralcameras.com/home)
+- [BaySpec](http://www.bayspec.com/spectroscopy/oci-uav-hyperspectral-camera/)
+- [Gamaya](http://gamaya.com/)
+- [SpectralCameras](http://www.spectralcameras.com/home)
+ - [Hyspex](http://www.hyspex.no/products/)
