@@ -18,4 +18,4 @@ b = the image of the 1 particular wavelength
 - [SpectralCameras](http://www.spectralcameras.com/home)
 - [HySpex](http://www.hyspex.no/products/)
 
-[http://diydrones.com/forum/topics/low-cost-hyperspectral-imager?id=705844%3ATopic%3A1788269&page=1#comments](http://diydrones.com/forum/topics/low-cost-hyperspectral-imager?id=705844%3ATopic%3A1788269&page=1#comments)
+[Low cost hyperspectral imager](http://diydrones.com/forum/topics/low-cost-hyperspectral-imager?id=705844%3ATopic%3A1788269&page=1#comments)
