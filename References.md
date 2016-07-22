@@ -2,4 +2,8 @@
 
 [Kaczmarz Method](https://en.wikipedia.org/wiki/Kaczmarz_method)
 
+[CONSTRAINED KACZMARZ’S CYCLIC PROJECTIONS FOR UNMIXING HYPERSPECTRAL DATA](http://www.eurasip.org/Proceedings/Eusipco/Eusipco2013/papers/1569744165.pdf)
+
+[https://inlieuofabettertitle.wordpress.com/2013/02/02/the-kaczmarz-method-for-solving-linear-systems-of-equations/](https://inlieuofabettertitle.wordpress.com/2013/02/02/the-kaczmarz-method-for-solving-linear-systems-of-equations/)
+
 [An all-reflective computed tomography imaging spectrometer](https://static1.squarespace.com/static/522a713fe4b0bb10fba8c377/t/52fef8c4e4b0405f6950165f/1392441540431/An+all-reflective+computed+tomography+imaging+spectrometer-SPIE.pdf)
